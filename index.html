@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade Average Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main>
+    <h1>Average Grade Calculator</h1>
+    <p>Enter your grades below. The average will update automatically.</p>
+
+    <form id="gradeForm" aria-label="Grade input form">
+      <div class="input-group">
+        <label for="subject1">Subject 1:</label>
+        <input type="number" id="subject1" min="0" max="100" aria-describedby="gradeHelp" />
+      </div>
+
+      <div class="input-group">
+        <label for="subject2">Subject 2:</label>
+        <input type="number" id="subject2" min="0" max="100" aria-describedby="gradeHelp" />
+      </div>
+
+      <div class="input-group">
+        <label for="subject3">Subject 3:</label>
+        <input type="number" id="subject3" min="0" max="100" aria-describedby="gradeHelp" />
+      </div>
+
+      <div class="input-group">
+        <label for="subject4">Subject 4:</label>
+        <input type="number" id="subject4" min="0" max="100" aria-describedby="gradeHelp" />
+      </div>
+
+      <div class="input-group">
+        <label for="subject5">Subject 5:</label>
+        <input type="number" id="subject5" min="0" max="100" aria-describedby="gradeHelp" />
+      </div>
+
+      <p id="gradeHelp" class="help-text">Enter numbers between 0 and 100.</p>
+    </form>
+
+    <div id="result" aria-live="polite">
+      <h2>Your Average: <span id="average">0</span></h2>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
